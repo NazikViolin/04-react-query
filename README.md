@@ -1,32 +1,25 @@
-# React + TypeScript + Vite
+# React Query Movies
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A movie search app built with React and TanStack Query. Search movies by title and browse the results page by page.
 
-Currently, two official plugins are available:
+## Live demo
+<PASTE FULL VERCEL LINK>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Search movies by title (TMDB API)
+- Pagination for search results
+- Movie details in a modal window
+- Data fetching and caching with TanStack Query
+- Loader and error messages
 
-## React Compiler
+## Technologies
+React, TypeScript, TanStack Query, Axios, TMDB API, CSS, Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
+1. Clone the repository
+2. `npm install`
+3. Add your TMDB token to a `.env` file
+4. `npm run dev`
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Author
+Nazar Zaverukha: [GitHub](https://github.com/NazikViolin) | [LinkedIn](https://www.linkedin.com/in/nazar-zaverukha/)
