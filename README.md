@@ -3,7 +3,7 @@
 A movie search app built with React and TanStack Query. Search movies by title and browse the results page by page.
 
 ## Live demo
-<PASTE FULL VERCEL LINK>
+https://04-react-query-omega-ecru.vercel.app
 
 ## Features
 - Search movies by title (TMDB API)
